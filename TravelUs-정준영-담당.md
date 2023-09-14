@@ -20,10 +20,10 @@
     - 사용자 프로필 useParams로 이동 변경
         - 기존의 이전 페이지에서 데이터를 받아오는게 아닌 현재 페이지에서 렌더링하기 위함
         
-1. 사용자 프로필 통합 및 페이지 렌더링 향상, 사용자 UI/UX 개선
+2. 사용자 프로필 통합 및 페이지 렌더링 향상, 사용자 UI/UX 개선
 - [사용자 프로필 관련 이슈 모음](https://github.com/FRONTENDSCHOOL5/final-04-fearless4/issues/119)
 
-1. 사용자 프로필 편집의 프로필 이미지 압축
+3. 사용자 프로필 편집의 프로필 이미지 압축
 - 기존 imageValidation (이미지 유효성 검사) 에 `browser-image-compression` 라이브러리 적용
     1. [이미지 압축 라이브러리 도입](https://github.com/FRONTENDSCHOOL5/final-04-fearless4/pull/134/commits/078d873c33b2d5f5647020aeb80c3d2db5c3b219)
     2. [API 로직 imgInstance로 코드 단순화](https://github.com/FRONTENDSCHOOL5/final-04-fearless4/pull/134/commits/2fea53cc10ee3627f979b8790ae91950d1ed9cc9)
