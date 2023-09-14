@@ -1,4 +1,4 @@
-## 리팩토링의 목표
+## 리팩토링/기능 추가의 목표
 - 성능 개선
 - React Query 로 코드 변경
 - axiosInstance 사용
