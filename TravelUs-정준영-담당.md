@@ -21,7 +21,7 @@
         - 기존의 이전 페이지에서 데이터를 받아오는게 아닌 현재 페이지에서 렌더링하기 위함
         
 1. 사용자 프로필 통합 및 페이지 렌더링 향상, 사용자 UI/UX 개선
-- (사용자 프로필 관련 이슈 모음)[https://github.com/FRONTENDSCHOOL5/final-04-fearless4/issues/119]
+- [사용자 프로필 관련 이슈 모음](https://github.com/FRONTENDSCHOOL5/final-04-fearless4/issues/119)
 
 1. 사용자 프로필 편집의 프로필 이미지 압축
 - 기존 imageValidation (이미지 유효성 검사) 에 `browser-image-compression` 라이브러리 적용
