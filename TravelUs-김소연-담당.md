@@ -19,7 +19,8 @@
 ### 1-1 홈피드 Lighthouse
 |                                리팩토링 전                        | 리팩토링 후|                                                        
 | :-------------------------------------------------------------------------------------------------------------------: | :------: |
-|![homefeed(전)](https://github.com/FRONTENDSCHOOL5/final-04-fearless4/assets/84113107/57d4f5fd-5c4a-4874-9421-8ee227db2a49)| ![homefeed(후)](https://github.com/FRONTENDSCHOOL5/final-04-fearless4/assets/84113107/ba766afd-a415-4a46-a01a-3f03381b0a08) | 
+|![homefeed(전)](https://github.com/FRONTENDSCHOOL5/final-04-fearless4/assets/84113107/57d4f5fd-5c4a-4874-9421-8ee227db2a49)|![homefeed(후)](https://github.com/FRONTENDSCHOOL5/final-04-fearless4/assets/84113107/8a52bf01-ef29-4e89-8dbc-f12423b88e99)
+  | 
 
 ### 2. 검색 페이지
 
